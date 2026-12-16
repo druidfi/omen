@@ -25,7 +25,7 @@
         }
     },
     "require": {
-        "php": "^8.1",
+        "php": "^8.3",
         "drupal/core-recommended": "^10.0 || ^11.0 || ^12.0",
         "ext-json": "*"
     },
@@ -40,7 +40,7 @@
             "symfony/runtime": false
         }
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
     "prefer-stable": true,
     "scripts": {
         "test": [

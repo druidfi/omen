@@ -77,7 +77,7 @@ Each system's `getEnvs()` maps system-native env vars to `DRUPAL_*` names.
 
 ## Running Tests
 
-Tests run inside Docker using `druidfi/drupal:php-8.2`:
+Tests run inside Docker using `druidfi/drupal:php-8.5`:
 
 ```bash
 make test              # All environments
